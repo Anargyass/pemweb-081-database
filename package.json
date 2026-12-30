@@ -1,0 +1,38 @@
+{
+  "name": "demo-nama-mahasiswa-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi nama mahasiswa dengan Express, TypeScript, Prisma, dan Neon Postgres",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "postinstall": "prisma generate",
+    "dev": "tsx watch src/index.ts",
+    "build": "prisma generate && tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/app.test.mjs",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "prisma db seed",
+    "db:studio": "prisma studio",
+    "db:setup": "prisma migrate deploy && prisma db seed"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "dotenv": "^18.0.10",
+    "express": "5.3.0",
+    "pg": "^8.23.1",
+    "prisma": "7.10.1"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.2",
+    "@types/pg": "^8.23.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}

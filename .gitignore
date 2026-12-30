@@ -1,0 +1,19 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+
+# Prisma Client di-generate dari schema, bukan ditulis tangan
+src/generated/
+
+# Rahasia — JANGAN pernah di-commit. Salin dari .env.example.
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel/
+
+# Lain-lain
+*.log
+.DS_Store
+Thumbs.db

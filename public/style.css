@@ -1,0 +1,12 @@
+body { background: #f4f6f8; color: #263238; font: 16px Arial, sans-serif; }
+main { max-width: 620px; margin: 40px auto; padding: 24px; background: white; }
+h1 { margin-top: 0; }
+form { display: grid; gap: 10px; }
+input, button { padding: 10px; font: inherit; }
+input { min-width: 0; border: 1px solid #aab4bc; }
+button { border: 0; background: #245a81; color: white; cursor: pointer; }
+button:disabled { opacity: 0.6; }
+#pesan { min-height: 20px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px 8px; border-bottom: 1px solid #ddd; text-align: left; overflow-wrap: anywhere; }
+th { background: #eaf0f5; }

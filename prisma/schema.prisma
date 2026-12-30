@@ -1,0 +1,18 @@
+// Satu-satunya tabel di database: mahasiswa dengan kolom id (auto increment) dan nama.
+// @@map("mahasiswa") membuat nama tabel di PostgreSQL huruf kecil.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Mahasiswa {
+  id   Int    @id @default(autoincrement())
+  nama String @db.VarChar(100)
+
+  @@map("mahasiswa")
+}

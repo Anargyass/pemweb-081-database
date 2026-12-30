@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">ERD pemweb_081</title>
+  <desc id="deskripsi">Tabel mahasiswa dengan kolom id (primary key, auto increment) dan nama (varchar 100, not null).</desc>
+  <rect width="520" height="230" fill="#f4f6f8"/>
+  <text x="24" y="32" font-size="16" font-weight="700" fill="#263238">ERD — Database pemweb_081 (Neon Postgres)</text>
+  <g>
+    <rect x="140" y="58" width="240" height="132" rx="8" fill="#ffffff" stroke="#245a81" stroke-width="2"/>
+    <rect x="140" y="58" width="240" height="34" rx="8" fill="#245a81"/>
+    <rect x="140" y="80" width="240" height="12" fill="#245a81"/>
+    <text x="260" y="81" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">mahasiswa</text>
+    <line x1="140" y1="112" x2="380" y2="112" stroke="#c7d2db"/>
+    <text x="154" y="134" font-size="13" fill="#263238" font-weight="700">PK  id</text>
+    <text x="366" y="134" text-anchor="end" font-size="12" fill="#546e7a">SERIAL (auto increment)</text>
+    <line x1="140" y1="145" x2="380" y2="145" stroke="#e3e9ee"/>
+    <text x="154" y="167" font-size="13" fill="#263238">nama</text>
+    <text x="366" y="167" text-anchor="end" font-size="12" fill="#546e7a">VARCHAR(100) NOT NULL</text>
+  </g>
+  <text x="140" y="214" font-size="12" fill="#546e7a">Satu tabel, tanpa relasi. Primary key: id. Sequence: mahasiswa_id_seq.</text>
+</svg>
